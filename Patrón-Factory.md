@@ -1,0 +1,1 @@
+Crea una clase factory que crea objetos concretos mediante un selector. El caller no conoce las clases concretas
