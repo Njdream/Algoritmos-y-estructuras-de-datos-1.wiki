@@ -46,13 +46,13 @@ Provee un conjunto de principios para calificar qué tan bien está el diseño d
 1. Estructurales: Cómo usar objetos entre sí mediante composición
 1. De comportamiento: Cómo comunicar objetos sin componerlos directamente
 
-*      Creacionales         Estructurales      De comportamiento
-*      Factory              Adapter            Intérprete
-*      Builder              Bridge             Cadena de responsabilidad
-*      Singleton            Composite          Comando
-*      Prototype            Decorator          Iterador
-*                           Facade             Memento
-*                           Proxy              Observer
+*      Creacionales         Estructurales               De comportamiento
+*      Factory              Adapter                     Intérprete
+*      Builder              Bridge                      Cadena de responsabilidad
+*      Singleton            Composite                   Comando
+*      Prototype            Decorator                   Iterador
+*                           Facade                      Memento
+*                           Proxy                       Observer
 *                           Abstract Factory
 
       
