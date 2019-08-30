@@ -5,3 +5,5 @@ Paradigma Orientado a objetos
 * Mayoritariamente, no generan lenguaje máquina
 * Poseen muchas estructuras sintácticas
 * Java / C++ / Python / Javascript…
+
+[Otros paradigmas](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Paradigma-de-Programaci%C3%B3n)
