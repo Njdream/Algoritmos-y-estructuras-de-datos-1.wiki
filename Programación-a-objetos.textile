@@ -1,0 +1,24 @@
+Breve introducción a Java
+* Java es un lenguaje de programación orientado
+* Se rige con la filosofía "Write once, run anywhere"- es portable
+* Al compilar el código, no se genera lenguaje máquina si no que se genera un código intermedio conocido, como ByteCode
+* La única maquina capaz de ejecutar ByteCode es la "Java Virtual Machine"(JVM)
+* La JVM es especificada por Oracle y es implementada por varias empresas. Osea existen distintas "marcas" de
+**JVM**
+1. Oracle
+2. IBM,etc...
+* En una computadora puede correr varias instancias de JVM
+* Cada proceso Java se ejecuta en una JVM aparte
+
+
+Java+JVM+Utilidades para programar, conforman una plataforma de software para el desarrollo de aplicaciones de usuario final
+
+Existen varias plataformas en Java:
+* SE(Standard Edition)- Aplicaciones de escritorio
+* ME(Mobile Edition)- Dispositivos moviles
+* EE(Enterprice Edition)- Aplicaciones Servidor
+
+Java se distribuye de varias formas:
+* JRE- mínimo para ejecutar programas
+* JDK- JRE+SE
+* Servidores de aplicaciones- Implementaciones de EE

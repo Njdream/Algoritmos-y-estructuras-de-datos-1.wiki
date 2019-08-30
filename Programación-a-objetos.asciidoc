@@ -1,9 +1,0 @@
-Breve introducción a Java
-* Java es un lenguaje de programación orientado
-* Se rige con la filosofía "Write once, run anywhere"- es portable
-* Al compilar el código, no se genera lenguaje máquina si no que se genera un código intermedio conocido, como ByteCode
-* La única maquina capaz de ejecutar ByteCode es la "Java Virtual Machine"(JVM)
-* La JVM es especificada por Oracle y es implementada por varias empresas. Osea existen distintas "marcas" de
-**JVM**
-1.Oracle
-2.IBM,ect
