@@ -1,0 +1,1 @@
+Crea una clase que funciona como Fachada para un subsistema complejo. El caller interactua con el Farcade y no con el subsistema directamente
