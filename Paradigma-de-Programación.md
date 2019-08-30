@@ -7,4 +7,4 @@ Paradigmas de Programación
 1. Funcional
 1. Lógico
 1. Imperativo
-1. Orientado a objetos
+1. [Orientado a objetos](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Paradigma-Orientado-a-objetos)
