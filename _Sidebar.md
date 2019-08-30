@@ -5,3 +5,4 @@
 
 **UML y Patrones de diseño**
 * [Software Development Lifeycle](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Software-Development-Lifeycle)
+* [Patrones de diseño](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Patr%C3%B3n-Factory)
