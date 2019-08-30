@@ -1,3 +1,4 @@
 **Programación de objetos**
 * [Breve introducción a Java](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Programaci%C3%B3n-a-objetos)
 * [Paradigmas de programación](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Paradigmas-de-Programaci%C3%B3n)
+* [Tipos de variables](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Tipo-de-variables)
