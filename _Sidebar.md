@@ -8,3 +8,4 @@
 * [Patrones de diseño](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Dise%C3%B1o-Orientado-a-objetos)
 
 **Estructuras de datos lineales**
+* [Estructura de datos lineales](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Estructuas-de-datos-lineales)
