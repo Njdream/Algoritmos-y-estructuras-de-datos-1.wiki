@@ -1,4 +1,4 @@
-En eclipse ir a Help- Eclipse Marketplace
+En eclipse ir a Help- Eclipse Marketplace y buscar Liberty
 * Liberty
 1. Elegir descargar JAVA EE 8 o 7 FULL PERFORM
 1. tiene que aparecer solamente Liberty server
