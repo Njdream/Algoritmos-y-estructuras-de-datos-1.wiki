@@ -18,3 +18,4 @@
 * [Árboles B](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Arboles-B)
 * [Arboles de expresión](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/%C3%81rboles-de-expresi%C3%B3n)
 * [Grafos]
+* [Búsquedas en grafos](https://github.com/Njdream/Algoritmos-y-estructuras-de-datos-1/wiki/Busqueda-en-grafos)
