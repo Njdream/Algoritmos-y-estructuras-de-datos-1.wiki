@@ -1,1 +1,3 @@
-Welcome to the Algoritmos-y-estructuras-de-datos-1 wiki!
+Este es el portafolio de Ignacio Lorenzo Martínez 2019068171
+del curso Algoritmos y estructuras de datos 1
+Es una recopilación de la materia del curso con algún que otro adicional investigado con diferentes fuentes que se dedican a explicar y a dar un mejor entendimiento de Java
