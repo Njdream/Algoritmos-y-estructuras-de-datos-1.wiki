@@ -8,3 +8,4 @@
 * Un grupo puede ser dirigido o no dirigido.
 * Los arcos pueden tener magnitud creando un grafo con peso
 *  El grado de un nodo es la cantidad de conexiones en las que participa
+
