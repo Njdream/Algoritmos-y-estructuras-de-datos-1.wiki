@@ -1,3 +1,4 @@
+* **dijkstra**
 * **La ruta más corta entre un nodo y el resto**
 * Es uno de los problemas más comunes de grafos
 * Edgar Dijsktra propone un algoritmo que calcula la ruta más corta:
@@ -25,3 +26,22 @@ Calcular el valor de todos los nodos a partir de A
 * C: 7
 
 * Se sigue seleccionando el menor no visitado y se recalcula
+
+
+
+
+
+* **Algoritmo de Warshall**
+* Permite determinar si hay camino entre cualquier par de nodos del grafo
+* Calcula la matriz de caminos de un grafo G de n vértices representado por la matriz de adyacencia A
+* Define una secuencia de matrices P0,P1...,Pn
+* Los elementos de cada matriz Pk[i,j] tiene un cero si no hay camino, o 1 si hay camino de Vi a V a traves Vk
+
+* Algortimo de camino m[as corto para todos los vértices
+*  se podria aplicar Dijkstra para todos los vértices, pero sería ineficiente
+*  El algoritmo de Floyd-Warshall es más directo para calcular las rutas óptimas para todos los vértices
+* El grafo se representa con la matriz de pesos. Si no hay arco/arista se considera infinito
+* La diagonal es infinito
+*  AL igual que warshall genera n matrices de nyn. En cada paso, se incorpora un nuevo vértice y se evalúan las rutas.
+* De igual forma, se generan n matrices de predecesores
+
